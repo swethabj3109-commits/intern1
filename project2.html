@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Website UI Redesign</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#0d0d0d;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+      color:white;
+    }
+
+    .card{
+      width:380px;
+      background:#151515;
+      border:1px solid #313131;
+      border-radius:20px;
+      padding:25px;
+      box-shadow:0 0 12px rgba(0,0,0,0.5);
+    }
+
+    .header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:30px;
+    }
+
+    .number{
+      width:58px;
+      height:58px;
+      background:#071b4d;
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:28px;
+      font-weight:bold;
+      color:#63a5ff;
+    }
+
+    .status{
+      background:#101827;
+      color:#8cb5ff;
+      padding:10px 18px;
+      border-radius:25px;
+      font-size:15px;
+      font-weight:bold;
+    }
+
+    .date{
+      font-size:18px;
+      color:#d8d8d8;
+      margin-bottom:15px;
+    }
+
+    .date span{
+      font-weight:bold;
+      color:white;
+    }
+
+    .overdue{
+      display:inline-block;
+      background:#471010;
+      color:#ff9d9d;
+      padding:10px 16px;
+      border-radius:22px;
+      font-weight:bold;
+      margin-bottom:25px;
+    }
+
+    hr{
+      border:none;
+      border-top:1px dashed #3a3a3a;
+      margin-bottom:30px;
+    }
+
+    h1{
+      font-size:42px;
+      line-height:1.2;
+      margin-bottom:20px;
+    }
+
+    .description{
+      font-size:20px;
+      line-height:1.6;
+      color:#d0d0d0;
+      margin-bottom:30px;
+    }
+
+    .feature-title{
+      color:#5ea7ff;
+      font-size:26px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    ul{
+      padding-left:25px;
+      margin-bottom:35px;
+    }
+
+    ul li{
+      font-size:20px;
+      line-height:1.6;
+      margin-bottom:14px;
+      color:#d5d5d5;
+    }
+
+    .outcome-title{
+      color:#00d084;
+      font-size:26px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .outcome{
+      font-size:20px;
+      line-height:1.6;
+      color:#d5d5d5;
+      margin-bottom:40px;
+    }
+
+    .btn{
+      display:flex;
+      justify-content:center;
+    }
+
+    button{
+      background:#0057ff;
+      border:none;
+      color:white;
+      padding:16px 35px;
+      border-radius:14px;
+      font-size:24px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#0045d4;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="header">
+      <div class="number">2</div>
+      <div class="status">AVAILABLE</div>
+    </div>
+
+    <div class="date">
+      📅 Due Date: <span>15 May 2026</span>
+    </div>
+
+    <div class="overdue">
+      Overdue by 6 Days
+    </div>
+
+    <hr>
+
+    <h1>Website UI Redesign</h1>
+
+    <div class="description">
+      Redesign the user interface of an existing website to improve usability.
+    </div>
+
+    <div class="feature-title">Key Features:</div>
+
+    <ul>
